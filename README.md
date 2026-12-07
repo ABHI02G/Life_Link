@@ -1,4 +1,4 @@
-# 🩺 LifeLink — AI-Powered Emergency Healthcare Platform
+#  LifeLink — AI-Powered Emergency Healthcare Platform
 
 ![Python](https://img.shields.io/badge/Python-3.9%2B-blue)
 ![Flask](https://img.shields.io/badge/Flask-Backend-red)
